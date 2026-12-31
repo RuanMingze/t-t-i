@@ -62,7 +62,7 @@ export function HeroSection() {
             className="mb-16 flex flex-col gap-4 sm:flex-row"
           >
             <Button size="lg" className="gap-2 px-8" asChild>
-              <a href="https://theguide.ruanmgjx.dpdns.org/" target="_blank" rel="noopener noreferrer">
+              <a href="https://toolbox.ruanftrix.cn/" target="_blank" rel="noopener noreferrer">
                 开始使用
                 <ArrowRight className="h-4 w-4" />
               </a>

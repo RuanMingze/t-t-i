@@ -31,7 +31,7 @@ const highlights = [
   {
     icon: Users,
     title: "多种登录方式",
-    description: "支持 Ruanm OAuth 2.0 和 GitHub OAuth 2.0 登录",
+    description: "支持 Ruanftrix OAuth 2.0 和 GitHub OAuth 2.0 登录",
   },
 ]
 

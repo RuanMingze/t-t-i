@@ -56,7 +56,7 @@ export function FooterSection() {
           {/* Copyright */}
           <div data-aos="fade-up" data-aos-delay="200" className="flex flex-col items-center gap-2 text-sm text-muted-foreground">
             <p className="flex items-center gap-1">
-              由 <span className="font-medium text-primary">RuanMingze (Ruanm)</span> 用 <Heart className="h-3 w-3 text-red-500" /> 打造
+              由 <span className="font-medium text-primary">RuanMingze (Ruanftrix)</span> 用 <Heart className="h-3 w-3 text-red-500" /> 打造
             </p>
             <p>MIT License · © {new Date().getFullYear()} TheGuide</p>
           </div>

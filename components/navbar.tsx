@@ -56,7 +56,7 @@ export function Navbar() {
             </a>
           </Button>
           <Button size="sm" asChild>
-            <a href="https://theguide.ruanmgjx.dpdns.org/" target="_blank" rel="noopener noreferrer">
+            <a href="https://toolbox.ruanftrix.cn/" target="_blank" rel="noopener noreferrer">
               开始使用
             </a>
           </Button>
@@ -101,7 +101,7 @@ export function Navbar() {
               </a>
             </Button>
             <Button size="sm" asChild>
-              <a href="https://theguide.ruanmgjx.dpdns.org/" target="_blank" rel="noopener noreferrer">
+              <a href="https://toolbox.ruanftrix.cn/" target="_blank" rel="noopener noreferrer">
                 开始使用
               </a>
             </Button>
